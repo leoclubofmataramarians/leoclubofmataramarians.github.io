@@ -214,6 +214,13 @@
     },
     {
       board: "executive",
+      role: "Immediate Past Club President",
+      name: "Leo Bisandi Mansari",
+      image: "images/exco/26-27/bisandi.jpg",
+      initials: "BM",
+    },
+    {
+      board: "executive",
       role: "1st Vice President",
       name: "Leo Hashma Humam",
       image: "images/exco/26-27/hashma.jpg",
@@ -225,13 +232,6 @@
       name: "Leo Ranumi Lehara",
       image: "images/exco/26-27/ranumi.jpg",
       initials: "RL",
-    },
-    {
-      board: "executive",
-      role: "Immediate Past Club President",
-      name: "Leo Bisandi Mansari",
-      image: "images/exco/26-27/bisandi.jpg",
-      initials: "BM",
     },
     {
       board: "executive",
